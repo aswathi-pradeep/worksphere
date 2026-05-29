@@ -1,0 +1,39 @@
+.otp-box {
+  text-align: center;
+}
+
+.otp-box h2 {
+  margin-bottom: 20px;
+}
+
+.otp-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+.otp-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+.resend-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #4f46e5;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+.resend-text:hover {
+  text-decoration: underline;
+  color: #3730a3;
+}

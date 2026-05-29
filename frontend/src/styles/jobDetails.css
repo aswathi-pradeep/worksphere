@@ -1,0 +1,507 @@
+.job-page {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.job-card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.job-card h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+.job-card p {
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.job-meta-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.meta-item {
+  background: #f8fafc;
+  border: 1px solid #eef2f7;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.meta-item span {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.meta-item strong {
+  color: #111827;
+  font-size: 15px;
+}
+
+.skills-box {
+  margin-top: 24px;
+}
+
+.skills-box h4 {
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.client-box {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  padding: 14px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.client-box:hover {
+  background: #f4f4f5;
+}
+
+.client-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.job-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.job-actions button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #111827;
+  color: #fff;
+  font-weight: 500;
+}
+
+.job-actions button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.applications {
+  margin-top: 30px;
+}
+
+.app-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.app-card button {
+  margin-right: 8px;
+  margin-top: 10px;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-box {
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.modal-box textarea,
+.modal-box input,
+.edit-box input,
+.edit-box textarea {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .job-meta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .job-card {
+    padding: 20px;
+  }
+
+  .job-card h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .job-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .job-page {
+    padding: 12px;
+  }
+
+  .job-actions {
+    flex-direction: column;
+  }
+
+  .job-actions button {
+    width: 100%;
+  }
+}
+
+
+
+
+
+.job-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+/* JOB CARD */
+.job-card {
+  background: white;
+  color: #333;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* TEXT */
+.job-desc {
+  color: #555;
+  margin: 10px 0;
+}
+
+/* SKILLS */
+.job-skills span {
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 6px 10px;
+  margin: 5px;
+  border-radius: 6px;
+  display: inline-block;
+  font-size: 13px;
+}
+
+/* BUDGET */
+.job-budget {
+  font-size: 18px;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* META */
+.job-meta {
+  color: #777;
+  font-size: 14px;
+}
+
+/* CLIENT */
+.client-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  background: #fafafa;
+
+
+  
+}
+
+.client-box:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.client-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.client-box h4 {
+  margin: 0;
+}
+
+.client-box small {
+  color: #4f46e5;
+}
+
+/* ACTIONS */
+.job-actions {
+  margin-top: 15px;
+}
+
+.job-actions button {
+  margin-right: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+.apply-btn {
+  background: #4f46e5;
+  color: white;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+/* APPLICATIONS */
+.applications-box {
+  margin-top: 25px;
+}
+
+/* APPLICATION CARD */
+.app-card {
+  background: white;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.app-card:hover {
+  transform: translateY(-2px);
+}
+
+/* HEADER */
+.app-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.app-header img {
+  width: 45px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* STATUS */
+.status {
+  font-weight: 600;
+}
+
+.status.accepted {
+  color: #16a34a;
+}
+
+.status.rejected {
+  color: #dc2626;
+}
+
+.status.pending {
+  color: #f59e0b;
+}
+
+/* BUTTON GROUP */
+.app-buttons button {
+  margin-right: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ===== MODAL OVERLAY ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* light blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* ===== MODAL BOX ===== */
+.modal-box {
+  background: white;
+  width: 420px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.25s ease;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== TEXTAREA ===== */
+.modal-box textarea {
+  width: 100%;
+  height: 110px;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  resize: none;
+  font-size: 14px;
+}
+
+/* ===== INPUT ===== */
+.modal-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+/* ===== BUTTON AREA ===== */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ===== BUTTONS ===== */
+.submit-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #4338ca;
+}
+
+.cancel-btn {
+  background: #e5e7eb;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
+
+/* EDIT BOX */
+.edit-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-box h3 {
+  margin-bottom: 10px;
+}
+
+.edit-box input,
+.edit-box textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.edit-box input:focus,
+.edit-box textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.15);
+}
+
+/* BUTTONS */
+.edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.save-btn {
+  background: #22c55e;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #ef4444;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

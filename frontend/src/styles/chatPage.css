@@ -1,0 +1,103 @@
+/* ===== PAGE BACKGROUND ===== */
+.chatPage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #eef2f7, #e6ecf3);
+}
+
+/* ===== HEADER ===== */
+.chatHeader {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* BACK BUTTON */
+.chatHeader span {
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.2s;
+}
+
+.chatHeader span:hover {
+  transform: translateX(-3px);
+}
+
+/* ===== CHAT WRAPPER ===== */
+.chatContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===== CHAT CARD ===== */
+.chatContainer > div {
+  width: 100%;
+  max-width: 750px;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ============================= */
+/* ✨ EXTRA VISUAL TOUCH */
+/* ============================= */
+
+/* subtle floating effect */
+.chatContainer > div:hover {
+  transform: translateY(-2px);
+  transition: 0.3s;
+}
+
+/* ============================= */
+/* 📱 MOBILE */
+/* ============================= */
+@media (max-width: 600px) {
+  .chatPage {
+    background: #ffffff;
+  }
+
+  .chatHeader {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .chatContainer {
+    padding: 0;
+  }
+
+  .chatContainer > div {
+    max-width: 100%;
+    height: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+/* ============================= */
+/* 📲 TABLET */
+/* ============================= */
+@media (max-width: 900px) {
+  .chatContainer {
+    padding: 10px;
+  }
+
+  .chatContainer > div {
+    max-width: 100%;
+  }
+}

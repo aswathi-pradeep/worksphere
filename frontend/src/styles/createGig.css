@@ -1,0 +1,234 @@
+/* =========================
+   PAGE WRAPPER
+========================= */
+.form-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6f7fb;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+.form-card {
+  width: 100%;
+  max-width: 650px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+
+/* =========================
+   SELECT DROPDOWN STYLE
+========================= */
+.form-card select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #fafafa;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-card select:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+/* =========================
+   TITLE
+========================= */
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #111827;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+.form-card input,
+.form-card textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  background: #fafafa;
+}
+
+.form-card textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+/* =========================
+   ERROR TEXT
+========================= */
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.form-card button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.form-card button:hover {
+  transform: translateY(-2px);
+}
+
+/* primary button */
+.form-card button:nth-child(1),
+.form-card button:nth-child(2),
+.form-card button:nth-child(3) {
+  background: #2563eb;
+  color: white;
+}
+
+/* back button style */
+.form-card button:first-of-type {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+/* =========================
+   BUTTON GROUP
+========================= */
+.form-card div {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* =========================
+   STEP TITLE STYLE
+========================= */
+.form-card h2 {
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.form-card h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #2563eb;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  border-radius: 10px;
+}
+
+/* =========================
+   PREVIEW BOX
+========================= */
+.preview {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  border-left: 4px solid #2563eb;
+}
+
+.preview h4 {
+  margin-bottom: 8px;
+}
+
+/* =========================
+   STEP INDICATOR (WIZARD FEEL)
+========================= */
+.step-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.step {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.step.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* =========================
+   FILE INPUT STYLE
+========================= */
+input[type="file"] {
+  background: white;
+  padding: 10px;
+  border: 1px dashed #bbb;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .form-card {
+    padding: 20px;
+  }
+
+  .form-card div {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

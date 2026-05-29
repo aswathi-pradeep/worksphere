@@ -1,0 +1,165 @@
+/* ===== MAIN CHAT BOX ===== */
+.chatBox {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ===== HEADER (inside chat if needed later) ===== */
+.chatTop {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-weight: 500;
+}
+
+/* ===== MESSAGES AREA ===== */
+.messagesBox {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #f7f9fc, #eef2f7);
+}
+
+/* ===== MESSAGE WRAPPER ===== */
+.messageRow {
+  display: flex;
+  align-items: flex-end;
+}
+
+/* ALIGNMENTS */
+.messageRow.sent {
+  justify-content: flex-end;
+}
+
+.messageRow.received {
+  justify-content: flex-start;
+}
+
+/* ===== MESSAGE BUBBLE ===== */
+.message {
+  padding: 10px 14px;
+  border-radius: 18px;
+  max-width: 65%;
+  font-size: 14px;
+  line-height: 1.4;
+  position: relative;
+  animation: fadeIn 0.2s ease-in;
+}
+
+/* SENT */
+.sent .message {
+  background: linear-gradient(135deg, #4CAF50, #43a047);
+  color: #fff;
+  border-bottom-right-radius: 6px;
+}
+
+/* RECEIVED */
+.received .message {
+  background: #ffffff;
+  color: #333;
+  border-bottom-left-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ===== MESSAGE TIME ===== */
+.messageTime {
+  font-size: 10px;
+  margin-top: 4px;
+  opacity: 0.6;
+}
+
+/* ===== INPUT AREA ===== */
+.inputBox {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-top: 1px solid #eee;
+  background: #fff;
+  gap: 10px;
+}
+
+/* INPUT FIELD */
+.inputBox input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.inputBox input:focus {
+  border-color: #4CAF50;
+}
+
+/* SEND BUTTON */
+.inputBox button {
+  padding: 10px 16px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #4CAF50, #43a047);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.inputBox button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== EMPTY TEXT ===== */
+.noMessages {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+}
+
+/* ===== SCROLLBAR ===== */
+.messagesBox::-webkit-scrollbar {
+  width: 5px;
+}
+
+.messagesBox::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================= */
+/* 📱 RESPONSIVE */
+/* ============================= */
+@media (max-width: 600px) {
+  .messagesBox {
+    padding: 12px;
+  }
+
+  .message {
+    max-width: 80%;
+    font-size: 13px;
+  }
+
+  .inputBox input {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .inputBox button {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}

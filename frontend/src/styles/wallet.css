@@ -1,0 +1,150 @@
+/* ===== PAGE ===== */
+.walletPage {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* ===== TITLE ===== */
+.walletTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ===== BALANCE CARD ===== */
+.balanceCard {
+  background: linear-gradient(135deg, #4CAF50, #43a047);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.balanceCard h3 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* ===== SECTION CARD ===== */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* ===== INPUT GROUP ===== */
+.inputGroup {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* INPUT */
+.inputGroup input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.inputGroup input:focus {
+  border-color: #4CAF50;
+}
+
+/* BUTTON */
+.inputGroup button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4CAF50;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.inputGroup button:hover {
+  background: #43a047;
+}
+
+/* WITHDRAW BUTTON */
+.withdrawBtn {
+  background: #333 !important;
+}
+
+/* ===== INFO TEXT ===== */
+.infoText {
+  color: #777;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* ===== TRANSACTIONS ===== */
+.transactions {
+  margin-top: 10px;
+}
+
+/* SINGLE TRANSACTION */
+.transactionItem {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ROW */
+.transactionTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* AMOUNT */
+.amount {
+  font-weight: 600;
+}
+
+/* CREDIT */
+.credit {
+  color: green;
+}
+
+/* DEBIT */
+.debit {
+  color: red;
+}
+
+/* DATE */
+.date {
+  font-size: 12px;
+  color: #999;
+}
+
+/* ============================= */
+/* 📱 RESPONSIVE */
+/* ============================= */
+@media (max-width: 600px) {
+  .walletPage {
+    padding: 15px;
+  }
+
+  .balanceCard {
+    padding: 20px;
+  }
+
+  .balanceCard h3 {
+    font-size: 22px;
+  }
+
+  .inputGroup {
+    flex-direction: column;
+  }
+
+  .inputGroup button {
+    width: 100%;
+  }
+}

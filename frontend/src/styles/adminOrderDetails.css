@@ -1,0 +1,191 @@
+.adminOrderPage {
+  padding: 24px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.adminOrderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.adminOrderHeader h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.adminOrderHeader p {
+  margin-top: 4px;
+  color: #6b7280;
+}
+
+.backBtn {
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.adminOrderGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+}
+
+.panel {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.05);
+}
+
+.sectionTitle {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* DETAILS */
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.detailBox {
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 14px;
+}
+
+.detailBox span {
+  display: block;
+  color: #6b7280;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+/* USERS */
+
+.userGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.userCard {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.userCard h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.userCard p {
+  margin: 4px 0;
+}
+
+/* DELIVERY */
+
+.deliveryItem {
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.deliveryItem a {
+  display: inline-block;
+  margin-top: 6px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.deliveryItem small {
+  display: block;
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+/* SIDEBAR */
+
+.stickyPanel {
+  position: sticky;
+  top: 20px;
+}
+
+.actionGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* BUTTONS */
+
+.primaryBtn,
+.dangerBtn {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primaryBtn {
+  background: #16a34a;
+  color: white;
+}
+
+.dangerBtn {
+  background: #dc2626;
+  color: white;
+}
+
+.successText {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.mutedText {
+  color: #6b7280;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .adminOrderGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .stickyPanel {
+    position: static;
+  }
+}
+
+@media (max-width: 700px) {
+  .detailGrid,
+  .userGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .adminOrderPage {
+    padding: 14px;
+  }
+
+  .adminOrderHeader h1 {
+    font-size: 22px;
+  }
+}

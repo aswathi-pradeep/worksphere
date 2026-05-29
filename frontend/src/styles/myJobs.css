@@ -1,0 +1,163 @@
+/* ================= BASE ================= */
+.myjobs-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  padding: 40px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* ================= HEADER ================= */
+.myjobs-header {
+  margin-bottom: 25px;
+}
+
+.myjobs-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.myjobs-header p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ================= LOADING ================= */
+.myjobs-loader {
+  text-align: center;
+  padding: 60px;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* ================= EMPTY STATE ================= */
+.myjobs-empty {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.myjobs-empty h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.myjobs-empty p {
+  color: #6b7280;
+}
+
+/* ================= GRID ================= */
+.myjobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+
+/* ================= CARD ================= */
+.myjobs-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #eef0f5;
+}
+
+.myjobs-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= TOP ================= */
+.myjobs-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.myjobs-top h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.4;
+}
+
+/* ================= BADGE ================= */
+.myjobs-badge {
+  background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+  color: #3730a3;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ================= DESCRIPTION ================= */
+.myjobs-desc {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* ================= FOOTER ================= */
+.myjobs-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+
+/* ================= BUTTONS ================= */
+.myjobs-btn {
+  flex: 1;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.myjobs-btn.primary {
+  background: #2563eb;
+  color: white;
+}
+
+.myjobs-btn.primary:hover {
+  background: #1d4ed8;
+}
+
+.myjobs-btn.secondary {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.myjobs-btn.secondary:hover {
+  background: #e5e7eb;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .myjobs-page {
+    padding: 20px;
+  }
+
+  .myjobs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .myjobs-footer {
+    flex-direction: column;
+  }
+}
